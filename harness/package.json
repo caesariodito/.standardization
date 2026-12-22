@@ -7,6 +7,10 @@
   "dependencies": {
     "@earendil-works/pi-coding-agent": "1.10.0"
   },
+  "overrides": {
+    "minimatch": ">=11.0.10",
+    "semver": ">=7.8.6"
+  },
   "scripts": {
     "test": "node --test",
     "validate-plan": "node scripts/validate-plan.mjs",
